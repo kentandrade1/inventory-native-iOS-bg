@@ -1,17 +1,12 @@
-//
-//  InventoryAppApp.swift
-//  InventoryApp
-//
-//  Created by Kent Andrade muñoz on 4/2/26.
-//
-
 import SwiftUI
 
 @main
 struct InventoryAppApp: App {
+    private let tokenStore = TokenStore()
+
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            AppRootView(tokenStore: tokenStore)
         }
     }
 }
